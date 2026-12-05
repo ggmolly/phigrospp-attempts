@@ -8,7 +8,7 @@ A mod for [Phigros++](https://github.com/ggmolly/PhigrosPlusPlus) that counts yo
 
 Open the **Mods** tab of the game's settings and pick Attempts in the catalog, or open [this link](phigrospp://install/ggmolly/phigrospp-attempts) on the device.
 
-It needs a Phigros++ newer than 1.2.1.
+It needs Phigros++ 1.2.2 or newer.
 
 ## How it works
 
